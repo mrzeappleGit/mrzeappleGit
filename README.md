@@ -86,7 +86,7 @@ Different platforms. Real problems to solve.
 <!-- STATS:START -->
 | Public repositories | Original repositories | Unarchived originals | Stars on originals |
 | :---: | :---: | :---: | :---: |
-| 24 | 21 | 19 | 3 |
+| 23 | 20 | 18 | 3 |
 
 <details>
 <summary>Languages across my original public repositories</summary>
@@ -98,16 +98,16 @@ Different platforms. Real problems to solve.
 | Java | 3 |
 | C# | 2 |
 | Swift | 2 |
-| TypeScript | 2 |
 | C | 1 |
 | HTML | 1 |
 | Kotlin | 1 |
+| TypeScript | 1 |
 
 GitHub's primary language per repository, including archived originals. Forks and repositories without a detected language are excluded from this table. These are repository counts, not code percentages or proficiency scores.
 
 </details>
 
-<sub>Updated 2026-12-25 (UTC) from the public GitHub API. Refreshed daily by [GitHub Actions](https://github.com/mrzeappleGit/mrzeappleGit/actions/workflows/stats.yml). Private work is not included.</sub>
+<sub>Updated 2026-12-26 (UTC) from the public GitHub API. Refreshed daily by [GitHub Actions](https://github.com/mrzeappleGit/mrzeappleGit/actions/workflows/stats.yml). Private work is not included.</sub>
 <!-- STATS:END -->
 
 [Explore my contribution activity →](https://github.com/mrzeappleGit?tab=overview)
