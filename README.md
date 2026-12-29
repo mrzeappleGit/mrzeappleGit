@@ -86,7 +86,7 @@ Different platforms. Real problems to solve.
 <!-- STATS:START -->
 | Public repositories | Original repositories | Unarchived originals | Stars on originals |
 | :---: | :---: | :---: | :---: |
-| 25 | 21 | 19 | 3 |
+| 27 | 22 | 20 | 3 |
 
 <details>
 <summary>Languages across my original public repositories</summary>
@@ -100,6 +100,7 @@ Different platforms. Real problems to solve.
 | Swift | 2 |
 | TypeScript | 2 |
 | C | 1 |
+| CSS | 1 |
 | HTML | 1 |
 | Kotlin | 1 |
 
@@ -107,7 +108,7 @@ GitHub's primary language per repository, including archived originals. Forks an
 
 </details>
 
-<sub>Updated 2026-12-28 (UTC) from the public GitHub API. Refreshed daily by [GitHub Actions](https://github.com/mrzeappleGit/mrzeappleGit/actions/workflows/stats.yml). Private work is not included.</sub>
+<sub>Updated 2026-12-29 (UTC) from the public GitHub API. Refreshed daily by [GitHub Actions](https://github.com/mrzeappleGit/mrzeappleGit/actions/workflows/stats.yml). Private work is not included.</sub>
 <!-- STATS:END -->
 
 [Explore my contribution activity →](https://github.com/mrzeappleGit?tab=overview)
